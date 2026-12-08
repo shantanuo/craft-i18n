@@ -215,14 +215,14 @@ class = "Embeddable"
 [[file]]
 locale = "bn"
 kind = "spelling-aff"
-url = "https://raw.githubusercontent.com/shantanuo/gamabhana/80cd740cbb4cdebb798427f5538128064abbb084/usr/share/hunspell/bn_IN.aff"
-commit = "80cd740cbb4cdebb798427f5538128064abbb084"
-sha256 = "6beeacefab0f691cb415c9ab8de227091a3be65510c3d8c0479513b261e61b97"
-size = 125422
+url = "https://raw.githubusercontent.com/shantanuo/gamabhana/46a82aed6607b6a3c825f22b7ce980a274d17a6f/usr/share/hunspell/bn_IN.aff"
+commit = "46a82aed6607b6a3c825f22b7ce980a274d17a6f"
+sha256 = "fec78dc99fa5f04bfb100f73b2333e008adbe3602ff91bdb9aa5911980e2978f"
+size = 125423
 licence = "GPL-3.0-only"
 class = "Download-only"
 name = "বাংলা"
-note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. Neither file gives a file-specific notice or author attribution for usr/share/hunspell/bn_IN.aff, so the evidence is repository-level."
+note = "At commit 46a82aed6607b6a3c825f22b7ce980a274d17a6f, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. Neither file gives a file-specific notice or author attribution for usr/share/hunspell/bn_IN.aff, so the evidence is repository-level."
 
 [[file]]
 locale = "bn"
@@ -2761,10 +2761,10 @@ url = "https://raw.githubusercontent.com/shantanuo/gamabhana/80cd740cbb4cdebb798
 commit = "80cd740cbb4cdebb798427f5538128064abbb084"
 sha256 = "fb798ef1d1a23718694c03793fd5b74cfc41c2009f242f0394d8764501d0935a"
 size = 9374
-licence = "GPL-3.0-only"
-class = "Excluded"
+licence = "GPL-3.0-only OR LGPL-2.1-or-later"
+class = "Download-only"
 name = "ಕನ್ನಡ"
-note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The kn_IN.aff header additionally says “Built from scratch for MySpell. Released under LGPL.”, but does not identify the LGPL version. The conflicting, version-unspecified file-level notice cannot be represented by the current SPDX allow-list; excluded pending licence clarification."
+note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The kn_IN.aff header says “Built from scratch for MySpell. Released under LGPL.”; recorded as LGPL-2.1-or-later per operator direction. The root LICENSE says GPL-3.0-only; both licence statements are retained."
 
 [[file]]
 locale = "kn"
@@ -2774,8 +2774,8 @@ commit = "80cd740cbb4cdebb798427f5538128064abbb084"
 sha256 = "9c02e401a4aa26bec76bca045af4a58d322c371a4267e8f1b062450001b29f51"
 size = 94099
 licence = "GPL-3.0-only"
-class = "Excluded"
-note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The locale is excluded because the paired kn_IN.aff carries a version-unspecified LGPL notice that cannot be represented by the current SPDX allow-list."
+class = "Download-only"
+note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The paired kn_IN.aff LGPL notice is recorded on that file."
 
 [[file]]
 locale = "kn"

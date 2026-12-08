@@ -2,4 +2,4 @@
 correct = ["বাংলা", "ভাষা", "বাড়ি", "পানি", "বিদ্যালয়", "ভারত"]
 incorrect = ["ভাষাষ", "পানীী", "বিদ্যালয়য়"]
 hidden = true
-reason = "craft-proof can't parse the pinned bn_IN.aff condition syntax (^য়া]া)"
+reason = "craft-proof cannot parse remaining malformed conditions in pinned bn_IN.aff"

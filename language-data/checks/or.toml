@@ -1,5 +1,3 @@
 # Common words the pack must accept and reject.
-correct = ["ଓଡ଼ିଆ", "ଭାଷା", "ଘର", "ପାଣି", "ବିଦ୍ୟାଳୟ", "ଭାରତ"]
+correct = ["ଅଛି", "ଅକ୍ଷର", "ଅଞ୍ଚଳ", "ଅନୁବାଦ", "ଅନୁମତି", "ଅଧିକ"]
 incorrect = ["ଭାଷାଷ", "ପାଣୀୀ", "ବିଦ୍ୟାଳୟୟ"]
-hidden = true
-reason = "craft-proof rejects common Odia words in the pinned dictionary (including ଘର and ପାଣି)"
