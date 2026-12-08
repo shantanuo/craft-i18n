@@ -1,3 +1,5 @@
 # Common words the pack must accept and reject.
 correct = ["ਪੰਜਾਬੀ", "ਭਾਸ਼ਾ", "ਘਰ", "ਪਾਣੀ", "ਸਕੂਲ", "ਭਾਰਤ"]
 incorrect = ["ਭਾਸ਼ਾਸ਼", "ਪਾਣੀੀ", "ਸਕੂਲਲ"]
+hidden = true
+reason = "craft-proof rejects common Punjabi words in the pinned dictionary (including ਸਕੂਲ and ਭਾਸ਼ਾ)"

@@ -2762,9 +2762,9 @@ commit = "80cd740cbb4cdebb798427f5538128064abbb084"
 sha256 = "fb798ef1d1a23718694c03793fd5b74cfc41c2009f242f0394d8764501d0935a"
 size = 9374
 licence = "GPL-3.0-only"
-class = "Download-only"
+class = "Excluded"
 name = "ಕನ್ನಡ"
-note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. Neither file gives a file-specific notice or author attribution for usr/share/hunspell/kn_IN.aff, so the evidence is repository-level."
+note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The kn_IN.aff header additionally says “Built from scratch for MySpell. Released under LGPL.”, but does not identify the LGPL version. The conflicting, version-unspecified file-level notice cannot be represented by the current SPDX allow-list; excluded pending licence clarification."
 
 [[file]]
 locale = "kn"
@@ -2774,8 +2774,8 @@ commit = "80cd740cbb4cdebb798427f5538128064abbb084"
 sha256 = "9c02e401a4aa26bec76bca045af4a58d322c371a4267e8f1b062450001b29f51"
 size = 94099
 licence = "GPL-3.0-only"
-class = "Download-only"
-note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. Neither file gives a file-specific notice or author attribution for usr/share/hunspell/kn_IN.dic, so the evidence is repository-level."
+class = "Excluded"
+note = "At commit 80cd740cbb4cdebb798427f5538128064abbb084, README.md says “Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.”; the root LICENSE says “GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007”. The locale is excluded because the paired kn_IN.aff carries a version-unspecified LGPL notice that cannot be represented by the current SPDX allow-list."
 
 [[file]]
 locale = "kn"
