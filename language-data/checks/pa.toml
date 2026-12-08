@@ -1,0 +1,3 @@
+# Common words the pack must accept and reject.
+correct = ["ਪੰਜਾਬੀ", "ਭਾਸ਼ਾ", "ਘਰ", "ਪਾਣੀ", "ਸਕੂਲ", "ਭਾਰਤ"]
+incorrect = ["ਭਾਸ਼ਾਸ਼", "ਪਾਣੀੀ", "ਸਕੂਲਲ"]
