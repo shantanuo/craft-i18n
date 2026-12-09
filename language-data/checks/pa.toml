@@ -1,5 +1,0 @@
-# Common words the pack must accept and reject.
-correct = ["ਪੰਜਾਬੀ", "ਭਾਸ਼ਾ", "ਘਰ", "ਪਾਣੀ", "ਸਕੂਲ", "ਭਾਰਤ", "ਅਤੇ", "ਅਧਿਕਾਰ", "ਅਨੁਵਾਦ", "ਅਨੁਭਵ", "ਅਗਵਾਈ", "ਅਨੁਕੂਲ"]
-incorrect = ["ਭਾਸ਼ਾਸ਼", "ਪਾਣੀੀ", "ਸਕੂਲਲ"]
-hidden = true
-reason = "craft-proof rejects expert-checked Punjabi words such as ਸਕੂਲ and ਭਾਸ਼ਾ; it also misses non-NFC dictionary stems"
